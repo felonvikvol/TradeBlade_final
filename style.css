@@ -698,6 +698,15 @@ html {
   .card {
     margin: 0 auto;
   }
+
+  .card_two,
+  .three_part{
+    margin-top: 20px;
+  }
+  .two_part{
+    display: block;
+  }
+
 }
 
 @media screen and (max-width: 1024px) {
